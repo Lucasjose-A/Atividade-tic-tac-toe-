@@ -1,0 +1,29 @@
+.square {
+  width: 100%;
+  height: 100%;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--bg);
+  border: 2px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.square:hover {
+  border-color: var(--accent);
+}
+
+.square:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+
+.square-x {
+  color: var(--accent);
+}
+
+.square-o {
+  color: #fbbf24;
+}
